@@ -1,1 +1,1 @@
-You can find all tutorial [here](https://ngspipes-client.herokuapp.com/help)
+You can find all tutorials [here](https://ngspipes-client.herokuapp.com/help)
